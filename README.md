@@ -1,4 +1,4 @@
-# RTX 5090 power limiting + undervolting on Arch Linux
+# ⚡ RTX 5090 power limiting + undervolting on Arch Linux
 
 A small personal repo for capping an NVIDIA GeForce **RTX 5090** to a
 comfortable, power-efficient operating point — and for understanding when
